@@ -3,11 +3,11 @@ package dev.alejandro.house;
 // Clase que utiliza un Builder para construir casas con configuraciones predefinidas.
 // Permite encapsular combinaciones comunes de atributos y evita duplicar código(No se si lo necesito o no)
 
-public class PredefinedHouseType {
+public class DirectorHouse {
 
     private final IHouseBuilder builder;
 
-    public PredefinedHouseType(IHouseBuilder builder) {
+    public DirectorHouse(IHouseBuilder builder) {
         this.builder = builder;
     }
 
